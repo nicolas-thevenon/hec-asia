@@ -1,0 +1,73 @@
+/* --- GOOGLE FONTS --- */
+@import url("https://fonts.googleapis.com/css?family=Lora:400,700|Roboto:300,400,700");
+
+/* --- COMPONENTS --- */
+@import url("components/avatar.css");
+@import url("components/banner.css");
+@import url("components/button.css");
+@import url("components/card.css");
+
+/* --- THEME COLORS --- */
+:root {
+  --red: #B71C1C;
+  --gold: #D4AF37;
+  --black: #0A0A0A;
+  --silver: #C0C0C0;
+  --white: #FFFFFF;
+}
+
+/* --- GENERAL STYLE --- */
+body {
+  font-family: 'Lora', serif;
+  font-size: 18px;
+  margin: 0;
+  background-color: var(--black);
+  color: var(--silver);
+  line-height: 1.6;
+}
+
+h1, h2, h3 {
+  font-family: 'Roboto', sans-serif;
+  font-weight: 700;
+  margin: 0;
+}
+
+a {
+  text-decoration: none;
+  transition: all 0.3s ease;
+}
+
+.container {
+  max-width: 1000px;
+  margin: 0 auto;
+  text-align: center;
+  padding: 0 20px;
+}
+
+.button-group {
+  display: flex;
+  justify-content: center;
+  gap: 15px;
+  margin-top: 30px;
+}
+
+/* --- TEAM SECTION --- */
+.team {
+  text-align: center;
+  padding: 60px 0;
+  background-color: #111;
+  border-top: 2px solid rgba(212, 175, 55, 0.3);
+}
+
+.team h2 {
+  color: var(--gold);
+  margin-bottom: 40px;
+}
+
+/* --- FORM SECTION --- */
+.form-container {
+  text-align: center;
+  padding: 60px 0;
+  background-color: #0F0F0F;
+  border-top: 2px solid rgba(192, 192, 192, 0.2);
+}
